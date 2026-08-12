@@ -7,7 +7,10 @@ Personal website for Kiranbir Sodhia. Plain HTML/CSS — no build step, no depen
 - `index.html` — home/bio
 - `publications.html` — technical papers + leadership interviews
 - `blog/index.html` — blog index; one HTML file per post (16 posts, migrated from Wix)
-- `css/style.css` — the entire theme (cream/navy/gold palette, Fraunces + Inter via Google Fonts)
+- `css/style.css` — the entire theme (cream/navy/gold palette, Fraunces + Inter)
+- `css/fonts.css` — self-hosted WOFF2 fonts (latin subset, no Google Fonts dependency)
+- `fonts/` — Fraunces + Inter WOFF2 files
+- `images/blog/` — blog post images (WebP)
 - `.nojekyll` — tells GitHub Pages to serve files as-is
 
 To edit a page, just edit its HTML. To add a blog post, copy any post file in `blog/`, change the title/date/content, and add an entry to the list in `blog/index.html`.
@@ -37,4 +40,4 @@ Pages serves `<username>.github.io` repos from main automatically; the site goes
 
 ## Note on images
 
-The 6 blog-post images and the original cover thumbnails are still hotlinked from the Wix CDN (`static.wixstatic.com`) — direct downloads weren't possible from this environment. They'll keep working even after the Wix site is unpublished as long as the media stays in your Wix media manager, but for full independence download them into an `images/` folder and update the `<img src>` paths in `blog/the-most-valuable-benefits.html`, `blog/unexpected-surprises-of-following-guidelines.html`, `blog/simple-clean.html`, and `blog/imessage-when-your-code-sucks.html`.
+Blog post images live in `images/blog/` as WebP. To add an image to a post, place the file there and reference it with explicit `width` and `height` plus `loading="lazy"`.
