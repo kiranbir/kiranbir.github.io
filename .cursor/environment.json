@@ -1,0 +1,16 @@
+{
+  "name": "Way of the Peaceful Coder (static site)",
+  "ports": [
+    {
+      "name": "web",
+      "port": 8000
+    }
+  ],
+  "terminals": [
+    {
+      "name": "web",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0",
+      "description": "Static file server for the site (mirrors GitHub Pages with .nojekyll). Open http://localhost:8000 to preview index.html, publications.html, reading.html, and blog/."
+    }
+  ]
+}
