@@ -461,6 +461,22 @@ main.home { max-width: none; padding: 0; }
 .bk-author { color: var(--navy-soft); font-size: 0.9rem; white-space: nowrap; }
 .bk-stars { color: var(--gold); letter-spacing: 0.1em; white-space: nowrap; flex-shrink: 0; }
 .bk-stars .dim { color: var(--rule); }
+.bk-stars .partial {
+  position: relative;
+  display: inline-block;
+  color: var(--rule);
+  letter-spacing: 0;
+  margin-right: 0.1em;
+}
+.bk-stars .partial::before {
+  content: "\2605";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--fill, 50%);
+  overflow: hidden;
+  color: var(--gold);
+}
 .bk-unrated { color: var(--navy-soft); font-style: italic; font-size: 0.85rem; white-space: nowrap; flex-shrink: 0; }
 
 /* Load more */
