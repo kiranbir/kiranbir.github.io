@@ -7,9 +7,9 @@ Personal website for Kiranbir Sodhia. Plain HTML/CSS — no build step, no depen
 - `index.html` — home/bio
 - `publications.html` — technical papers + leadership interviews
 - `blog/index.html` — blog index; one HTML file per post (16 posts, migrated from Wix)
-- `css/style.css` — the entire theme (cream/navy/gold palette, Fraunces + Inter)
+- `css/style.css` — the entire theme (Wabi-Sabi Ink light + auto Midnight Study dark, Newsreader + Inter + IBM Plex Mono)
 - `css/fonts.css` — self-hosted WOFF2 fonts (latin subset, no Google Fonts dependency)
-- `fonts/` — Fraunces + Inter WOFF2 files
+- `fonts/` — Newsreader, Inter, and IBM Plex Mono WOFF2 files
 - `images/blog/` — blog post images (WebP)
 - `.nojekyll` — tells GitHub Pages to serve files as-is
 
